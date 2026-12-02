@@ -1,0 +1,30 @@
+
+
+# Generated shell configuration
+/dms/
+/scheme/current.lua
+
+# HyprMod
+hyprland-gui.lua
+
+# Editor and backup files
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+*.tmp
+
+# Editor settings and caches
+/.vscode/
+/.idea/
+/.cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS metadata
+.DS_Store
+Thumbs.db
