@@ -1,6 +1,6 @@
 # Hyprland Configuration
 
-A personal, modular Lua-based Hyprland configuration for Arch Linux, designed to work alongside a custom Quickshell desktop shell. All compositor settings are managed directly through Lua files.
+A personal, modular Lua-based Hyprland configuration for Arch Linux, designed to work alongside a custom [Quickshell desktop shell](https://github.com/arinraval/quickshell-config). All compositor settings are managed directly through Lua files.
 
 ![Desktop](screenshots/preview.png)
 
@@ -57,7 +57,7 @@ The custom Quickshell configuration and wallpaper are not included in this repos
 
 > Back up your existing Hyprland configuration before installing. This configuration is tailored to a personal Arch Linux setup.
 
-Install the required dependencies using your preferred package manager, then clone the repository. Replace the placeholder URL with the actual repository URL.
+Install the required dependencies using your preferred package manager, then clone the repository.
 
 ```bash
 git clone https://github.com/arinraval/hyprland-config.git
@@ -165,3 +165,4 @@ This is a personal configuration, not a standalone desktop environment or a univ
 
 - [Hyprland Wiki](https://wiki.hypr.land/)
 - [Quickshell](https://quickshell.org/)
+- [Quickshell Config](https://github.com/arinraval/quickshell-config) — My custom desktop shell, including a vertical taskbar, system applets, Spotlight search and power menu.
